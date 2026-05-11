@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../task 2.2/style/main.css" />
+    <title>Task 2.4</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Task 2.4</h1>
+      <form id="form__main">
+        <label>Имя:</label>
+        <input
+          type="text"
+          name="name"
+          required
+          placeholder="Введите имя.."
+          data-reg="^[A-Za-zА-Яа-яёЁ\s]+$"
+        />
+
+        <label>Телефон:</label>
+        <input
+          type="tel"
+          name="phone"
+          required
+          placeholder="+7 (999) 999-99-99"
+          data-reg="^((8|\+7)[\- ]?)?(\(?\d{3}\)?[\- ]?)?[\d\- ]{7,10}$"
+        />
+
+        <label>E‑mail:</label>
+        <input
+          type="email"
+          name="email"
+          data-reg="^[\w.-]+@[\w.-]+\.\w{2,}$"
+          placeholder="user@inbox.ru"
+        />
+          
+        <div style="display: flex; gap: 10px; margin-top: 15px;">
+          <button type="button" id="btn__undo" disabled>Назад</button>
+          <button type="submit">Отправить</button>
+        </div>
+      </form>
+    </div>
+
+    
+    <script src="./script/index.js"></script>
+  </body>
+</html>

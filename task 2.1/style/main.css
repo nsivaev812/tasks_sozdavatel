@@ -1,0 +1,45 @@
+.catalog-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 10px;
+}
+
+.card {
+  width: 100%;
+  border: 2px solid black;
+  height: 100px;
+  border-radius: 10px;
+}
+
+@media (max-width: 1024px) {
+  .catalog-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .catalog-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+/* viewButtons */
+
+button {
+  background-color: transparent;
+  border-radius: 5px;
+  margin: 5px 0 10px 0;
+}
+
+.active {
+  border: 3px solid black;
+}
+
+.catalog-container.list-view {
+  display: block;
+}
+
+.catalog-container.list-view .card {
+  width: 100%;
+  margin-bottom: 10px;
+}

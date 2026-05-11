@@ -1,0 +1,14 @@
+.plus-icon::before {
+  content: "[+] ";
+  cursor: pointer;
+}
+.minus-icon::before {
+  content: "[-] ";
+  cursor: pointer;
+}
+.hidden-list {
+  display: none;
+}
+.visible-list {
+  display: block;
+}
